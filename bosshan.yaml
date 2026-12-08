@@ -318,70 +318,6 @@ proxies:
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: 日本 06
-    server: aliyun-sh.linkcubecloud.com
-    port: 8200
-    type: trojan
-    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
-    sni: cos.ap-guangzhou.myqcloud.com
-    skip-cert-verify: true
-    udp: true
-  - name: 日本 07
-    server: aliyun-sh.linkcubecloud.com
-    port: 8201
-    type: trojan
-    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
-    sni: cos.ap-guangzhou.myqcloud.com
-    skip-cert-verify: true
-    udp: true
-  - name: 日本 08
-    server: aliyun-sh.linkcubecloud.com
-    port: 8203
-    type: trojan
-    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
-    sni: cos.ap-guangzhou.myqcloud.com
-    skip-cert-verify: true
-    udp: true
-  - name: 日本 09
-    server: aliyun-sh.linkcubecloud.com
-    port: 8202
-    type: trojan
-    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
-    sni: cos.ap-guangzhou.myqcloud.com
-    skip-cert-verify: true
-    udp: true
-  - name: 日本 10
-    server: aliyun-sh.linkcubecloud.com
-    port: 8204
-    type: trojan
-    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
-    sni: cos.ap-guangzhou.myqcloud.com
-    skip-cert-verify: true
-    udp: true
-  - name: 日本 11
-    server: aliyun-sh.linkcubecloud.com
-    port: 8205
-    type: trojan
-    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
-    sni: cos.ap-guangzhou.myqcloud.com
-    skip-cert-verify: true
-    udp: true
-  - name: 日本 12
-    server: aliyun-sh.linkcubecloud.com
-    port: 8207
-    type: trojan
-    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
-    sni: cos.ap-guangzhou.myqcloud.com
-    skip-cert-verify: true
-    udp: true
-  - name: 日本 13
-    server: aliyun-sh.linkcubecloud.com
-    port: 8206
-    type: trojan
-    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
-    sni: cos.ap-guangzhou.myqcloud.com
-    skip-cert-verify: true
-    udp: true
   - name: 狮城 03
     server: aliyun-gz.linkcubecloud.com
     port: 8300
@@ -592,14 +528,6 @@ proxy-groups:
       - 香港 08
       - 香港 09
       - 香港 10
-      - 日本 06
-      - 日本 07
-      - 日本 08
-      - 日本 09
-      - 日本 10
-      - 日本 11
-      - 日本 12
-      - 日本 13
       - 狮城 03
       - 狮城 04
       - 狮城 05
@@ -631,14 +559,6 @@ proxy-groups:
       - 香港 08
       - 香港 09
       - 香港 10
-      - 日本 06
-      - 日本 07
-      - 日本 08
-      - 日本 09
-      - 日本 10
-      - 日本 11
-      - 日本 12
-      - 日本 13
       - 狮城 03
       - 狮城 04
       - 狮城 05
@@ -844,14 +764,6 @@ proxy-groups:
       - 日本 03
       - 日本 04
       - 日本 05
-      - 日本 06
-      - 日本 07
-      - 日本 08
-      - 日本 09
-      - 日本 10
-      - 日本 11
-      - 日本 12
-      - 日本 13
   - name: 🇯🇵 日本选择
     type: select
     proxies:
@@ -860,14 +772,6 @@ proxy-groups:
       - 日本 03
       - 日本 04
       - 日本 05
-      - 日本 06
-      - 日本 07
-      - 日本 08
-      - 日本 09
-      - 日本 10
-      - 日本 11
-      - 日本 12
-      - 日本 13
   - name: 🇺🇸 美国测速
     type: url-test
     url: https://www.gstatic.com/generate_204
@@ -946,7 +850,8 @@ proxy-groups:
       - 韩国 02
       - 韩国 03
 rules:
-  - AND,((IP-CIDR,8.8.8.8/32,no-resolve),(DST-PORT,853),(NETWORK,tcp)),🚀 全局设置韩总专线2027.12
+  - AND,((IP-CIDR,8.8.8.8/32,no-resolve),(DST-PORT,853),(NETWORK,tcp)),🚀
+    全局设置韩总专线2027.12
   - DOMAIN-SUFFIX,messense.me,DIRECT
   - DOMAIN-SUFFIX,futunn.com,DIRECT
   - DOMAIN-SUFFIX,jd.com,DIRECT
