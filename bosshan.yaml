@@ -836,6 +836,9 @@ proxy-groups:
       - 韩国 02
       - 韩国 03
 rules:
+  - DOMAIN,gemini.google.com,🤖 codex
+  - DOMAIN,geminiweb-pa.googleapis.com,🤖 codex
+  - DOMAIN,clientservices.googleapis.com,🤖 codex
   - AND,((IP-CIDR,8.8.8.8/32,no-resolve),(DST-PORT,853),(NETWORK,tcp)),🚀
     全局设置韩总专线2027.12
   - DOMAIN-SUFFIX,messense.me,DIRECT
