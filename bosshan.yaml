@@ -145,28 +145,15 @@ proxies:
     flow: xtls-rprx-vision
   - name: 日本 03
     type: anytls
-    server: 34.104.233.37
+    server: 35.243.78.224
     port: 1443
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: jpg2.nivagate.com
+    sni: jpg-20261204.nivagate.com
     client-fingerprint: chrome
-  - name: 日本 04
-    server: 45.137.180.23
-    port: 40011
-    sni: 45.137.180.23
-    up: 0
-    down: 0
-    skip-cert-verify: false
-    ports: 40000-40015
-    hop-interval: 30
-    type: hysteria2
-    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
-    obfs: salamander
-    obfs-password: MLog68OYCOg4ZNDxywFF09cHOyJdLml7
   - name: 日本 05
     type: anytls
-    server: 34.84.104.47
+    server: 34.84.39.168
     port: 8443
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
@@ -174,41 +161,23 @@ proxies:
     client-fingerprint: chrome
   - name: 韩国 01
     type: anytls
-    server: 35.200.90.194
+    server: 34.104.175.101
     port: 2053
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
     sni: 116.204.169.174
     client-fingerprint: chrome
   - name: 狮城 01
-    type: vless
-    server: 35.247.161.179
-    port: 1443
-    uuid: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
-    alterId: 0
-    cipher: auto
-    udp: true
-    encryption: none
-    tls: true
-    flow: xtls-rprx-vision
-    skip-cert-verify: false
-    servername: www.apple.com
-    reality-opts:
-      public-key: mb5fJaC2WnZbu-EaapyDUb0ufTJKQOPXb8AfNEWMhGs
-      short-id: 74f7ccad2a64a6fd
-    client-fingerprint: chrome
-    network: tcp
-  - name: 狮城 02
     type: anytls
-    server: 136.85.55.57
-    port: 8043
+    server: 34.143.155.35
+    port: 2082
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: n8818.us-entry.nivagate.com
+    sni: sgg2.nivagate.com
     client-fingerprint: chrome
   - name: 美国 11
     type: anytls
-    server: 103.119.13.43
+    server: 104.166.77.72
     port: 2087
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
@@ -216,43 +185,43 @@ proxies:
     client-fingerprint: chrome
   - name: 美国 12
     type: anytls
-    server: 103.119.13.43
+    server: 104.166.77.166
     port: 1443
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: n2674.us-entry.nivagate.com
+    sni: n2614.us-entry.nivagate.com
     client-fingerprint: chrome
   - name: 美国 13
     type: anytls
-    server: 156.225.88.182
+    server: 103.119.13.51
     port: 8443
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: n3663.us-entry.nivagate.com
+    sni: n3568.us-entry.nivagate.com
     client-fingerprint: chrome
   - name: 美国 14
     type: anytls
-    server: 156.225.88.182
+    server: 156.225.88.183
     port: 8443
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: n3328.us-entry.nivagate.com
+    sni: n3363.us-entry.nivagate.com
     client-fingerprint: chrome
   - name: 美国 15
     type: anytls
-    server: 104.166.77.73
+    server: 104.166.77.166
     port: 8443
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: n3728.us-entry.nivagate.com
+    sni: n3708.us-entry.nivagate.com
     client-fingerprint: chrome
   - name: 美国 16
     type: anytls
-    server: 104.166.77.73
+    server: 104.166.77.70
     port: 1443
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: n2982.us-entry.nivagate.com
+    sni: n2958.us-entry.nivagate.com
     client-fingerprint: chrome
   - name: 香港 03
     server: aliyun-gz.linkcubecloud.com
@@ -478,6 +447,22 @@ proxies:
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
+  - name: 日本 06
+    type: anytls
+    server: 34.153.207.147
+    port: 2052
+    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
+    udp: true
+    sni: n4418.jpg-20261204.nivagate.com
+    client-fingerprint: chrome
+  - name: 美国 25
+    type: anytls
+    server: 103.119.13.43
+    port: 8443
+    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
+    udp: true
+    sni: n3483.us-entry.nivagate.com
+    client-fingerprint: chrome
 proxy-groups:
   - name: 🚀 全局设置韩总专线2027.12
     type: select
@@ -602,17 +587,17 @@ proxy-groups:
       - 美国 09
       - 美国 10
       - 日本 03
-      - 日本 04
       - 日本 05
       - 韩国 01
       - 狮城 01
-      - 狮城 02
       - 美国 11
       - 美国 12
       - 美国 13
       - 美国 14
       - 美国 15
       - 美国 16
+      - 日本 06
+      - 美国 25
   - name: 🛟 备用手动(选择)
     type: select
     proxies:
@@ -633,17 +618,17 @@ proxy-groups:
       - 美国 09
       - 美国 10
       - 日本 03
-      - 日本 04
       - 日本 05
       - 韩国 01
       - 狮城 01
-      - 狮城 02
       - 美国 11
       - 美国 12
       - 美国 13
       - 美国 14
       - 美国 15
       - 美国 16
+      - 日本 06
+      - 美国 25
   - name: 📹 youtube
     type: select
     proxies:
@@ -762,16 +747,16 @@ proxy-groups:
       - 日本 01
       - 日本 02
       - 日本 03
-      - 日本 04
       - 日本 05
+      - 日本 06
   - name: 🇯🇵 日本选择
     type: select
     proxies:
       - 日本 01
       - 日本 02
       - 日本 03
-      - 日本 04
       - 日本 05
+      - 日本 06
   - name: 🇺🇸 美国测速
     type: url-test
     url: https://www.gstatic.com/generate_204
@@ -802,6 +787,7 @@ proxy-groups:
       - 美国 22
       - 美国 23
       - 美国 24
+      - 美国 25
   - name: 🇺🇸 美国选择
     type: select
     proxies:
@@ -829,6 +815,7 @@ proxy-groups:
       - 美国 22
       - 美国 23
       - 美国 24
+      - 美国 25
   - name: 🌍 其他国家
     type: select
     proxies:
@@ -836,7 +823,6 @@ proxy-groups:
       - 台湾 02
       - 韩国 01
       - 狮城 01
-      - 狮城 02
       - 狮城 03
       - 狮城 04
       - 狮城 05
